@@ -1,18 +1,18 @@
 {% set name = "partialjson" %}
-{% set version = "0.0.8" %}
+{% set version = "1.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 91217e19a15049332df534477f56420065ad1729cedee7d8c7433e1d2acc7dca
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 64fda6610d8a203b8cc4034369c799f1d5d279f4134c81f4d85a1b1342ae72a9
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
   noarch: python
-  number: 1
+  number: 0
 
 requirements:
   host:
@@ -42,4 +42,4 @@ about:
 extra:
   recipe-maintainers:
     - raybellwaves
-  
+
